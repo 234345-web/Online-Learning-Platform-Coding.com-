@@ -1,0 +1,48 @@
+.manage-courses {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: auto;
+}
+
+.manage-courses h2 {
+  margin-bottom: 20px;
+}
+
+.manage-courses input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.manage-courses button {
+  padding: 10px 16px;
+  margin-left: 10px;
+  background-color: #43a047;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.manage-courses button:hover {
+  background-color: #388e3c;
+}
+
+.manage-courses ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.manage-courses li {
+  background: #f1f1f1;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

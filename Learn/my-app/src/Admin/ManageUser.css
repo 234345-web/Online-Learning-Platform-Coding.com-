@@ -1,0 +1,38 @@
+.manage-users {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: auto;
+}
+
+.manage-users h2 {
+  margin-bottom: 20px;
+}
+
+.manage-users ul {
+  list-style: none;
+  padding: 0;
+}
+
+.manage-users li {
+  background: #f1f1f1;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manage-users button {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.manage-users button:hover {
+  background: #c62828;
+}
